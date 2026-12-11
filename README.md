@@ -1,2 +1,2 @@
 # Basic-Calculator
-I developed a simple calculator using HTML,CSS &amp; JavaScript only
+A simple calculator built with HTML, CSS, and JavaScript, featuring a clean and minimal green-themed design.
